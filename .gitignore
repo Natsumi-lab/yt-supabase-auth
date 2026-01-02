@@ -16,6 +16,7 @@
 # next.js
 /.next/
 /out/
+.next/cache
 
 # production
 /build
@@ -32,6 +33,12 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+.env.local
+env/
+.env
+.env.*
+.env.development.local
+.env.production.local
 
 # vercel
 .vercel
@@ -39,3 +46,18 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+
+/supabase/temp
+
+/coverage
+
+.vercel
